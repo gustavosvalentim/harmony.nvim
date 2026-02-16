@@ -124,6 +124,24 @@ theme.CursorColumn = { bg = colors.currentLine }
 theme.FloatBorder = { fg = colors.border }
 theme.FloatTitle = { fg = colors.primary, bold = true }
 
+-- mini.pick
+theme.MiniPickBorder = { fg = colors.border }
+theme.MiniPickBorderBusy = { fg = colors.orange }
+theme.MiniPickBorderText = { fg = colors.comment }
+theme.MiniPickCursor = { reverse = true }
+theme.MiniPickHeader = { fg = colors.secondary, bold = true }
+theme.MiniPickIconDirectory = { fg = colors.secondary }
+theme.MiniPickIconFile = { fg = colors.foreground }
+theme.MiniPickMatchCurrent = { fg = colors.foreground, bg = colors.selection, bold = true }
+theme.MiniPickMatchMarked = { fg = colors.background, bg = colors.yellow, bold = true }
+theme.MiniPickMatchRanges = { fg = colors.yellow, bold = true }
+theme.MiniPickNormal = { fg = colors.foreground, bg = colors.darker }
+theme.MiniPickPreviewLine = { bg = colors.selection }
+theme.MiniPickPreviewRegion = { bg = colors.selection }
+theme.MiniPickPrompt = { fg = colors.primary, bold = true }
+theme.MiniPickPromptCaret = { fg = colors.primary }
+theme.MiniPickPromptPrefix = { fg = colors.comment }
+
 -- Apply theme
 for group, hl in pairs(theme) do
   vim.api.nvim_set_hl(0, group, hl)
